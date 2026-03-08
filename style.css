@@ -54,17 +54,23 @@ body{
     transition: all 0.3s ease;
     border-radius: 5px;  
 }
-.btn-container button:nth-child(2):hover,
-.btn-container button:nth-child(1){
+.btn-container button:nth-child(1) {
     background-color: #f10c0c;
-    border: none;
     color: white;
 }
-.btn-container button:nth-child(1):hover,
-.btn-container button:nth-child(2){
+
+.btn-container button:nth-child(1):hover {
+    background-color: #d10a0a;
+}
+
+.btn-container button:nth-child(2) {
     background-color: white;
-    border: 1px solid #ccc;
     color: black;
+    border: 1px solid #ccc;
+}
+
+.btn-container button:nth-child(2):hover {
+    background-color: #f1f1f1;
 }
 
 .footer-sig-in{
