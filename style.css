@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    line-height: 1.6;
+    background-color: black;
+}
+
+
+.signin{
+    padding: 100px;
+    background-color: white;
+}
+
+
+
+.inputs-container input{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 5px 0;
+    margin: 15px 0;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    font-size: 17px;
+    transition: all 0.3s ease;
+    outline: none;
+}
+.inputs-container input:focus,
+.inputs-container input:hover{
+    border-bottom: 1px solid #020202;
+}
+
+.btn-container button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 0;
+    color: white;
+    font-size: 14px;  
+    font-weight: 600;
+    border: none;
+    margin: 10px 0;
+    transition: all 0.3s ease;
+    border-radius: 5px;  
+}
+.btn-container button:nth-child(2):hover,
+.btn-container button:nth-child(1){
+    background-color: #f10c0c;
+    border: none;
+    color: white;
+}
+.btn-container button:nth-child(1):hover,
+.btn-container button:nth-child(2){
+    background-color: white;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+.footer-sig-in{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #575656;
+}
+
+.log-in{
+    margin: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.log-in:hover{
+    text-decoration: underline;
+}
